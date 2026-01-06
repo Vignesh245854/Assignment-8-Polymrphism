@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AreaOfRectangle", "AreaOfRectangle\AreaOfRectangle.csproj", "{0DC0C1F3-AF7D-4F97-AFB5-26DED8E826AC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArithmaticCalculator", "ArithmaticCalculator\ArithmaticCalculator.csproj", "{61D805DA-A1FD-4F2D-8E83-7ABF4465706B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0DC0C1F3-AF7D-4F97-AFB5-26DED8E826AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DC0C1F3-AF7D-4F97-AFB5-26DED8E826AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DC0C1F3-AF7D-4F97-AFB5-26DED8E826AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DC0C1F3-AF7D-4F97-AFB5-26DED8E826AC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61D805DA-A1FD-4F2D-8E83-7ABF4465706B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61D805DA-A1FD-4F2D-8E83-7ABF4465706B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61D805DA-A1FD-4F2D-8E83-7ABF4465706B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61D805DA-A1FD-4F2D-8E83-7ABF4465706B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9CE497C3-4A2A-49F5-8877-6A62C8D2F24C}
+	EndGlobalSection
+EndGlobal
